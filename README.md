@@ -53,18 +53,6 @@ An Indian e-commerce store built with plain **HTML5, CSS3 and vanilla JavaScript
 | Privacy, Terms, Returns | `privacy-policy.html`, `terms.html`, `returns-policy.html` | No |
 | Not found | `404.html` | No |
 
-## Screenshots
-
-Add your screenshots to `docs/screenshots/` and keep this section updated.
-
-| Home | Product | Cart |
-|---|---|---|
-| ![Home](docs/screenshots/home.png) | ![Product](docs/screenshots/product.png) | ![Cart](docs/screenshots/cart.png) |
-
-| Checkout | Orders | Dark mode |
-|---|---|---|
-| ![Checkout](docs/screenshots/checkout.png) | ![Orders](docs/screenshots/orders.png) | ![Dark mode](docs/screenshots/dark.png) |
-
 ## Folder structure
 
 ```
