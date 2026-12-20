@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DesiKart - Shop Indian fashion, electronics, kitchen and festive essentials</title>
+  <meta name="description" content="DesiKart: prices in ₹, GST invoice, free delivery above ₹499 and Cash on Delivery across India.">
+  <meta name="theme-color" content="#27338a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="load-warning" class="load-warning" role="alert" hidden></div>
+  <script>
+    // Shows a clear message if the site is opened by double-click or a project file is missing.
+    (function () {
+      var box = document.getElementById("load-warning");
+      function show(msg) { box.textContent = msg; box.hidden = false; }
+      if (location.protocol === "file:") {
+        show("Open this site through a local server (VS Code Live Server, or run: python -m http.server). Browsers block JavaScript modules on file:// pages.");
+      }
+      window.addEventListener("error", function (e) {
+        var t = e.target;
+        if (t && (t.tagName === "SCRIPT" || t.tagName === "LINK")) {
+          show("A project file did not load: " + (t.src || t.href) + ". Keep the css/ and js/ folders exactly as they are in the zip.");
+        }
+      }, true);
+    })();
+  </script>
+  <a class="skip" href="#shop">Skip to products</a>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1 id="sale-title">Festive Sale</h1>
+        <p>Extra 20% off with code <strong>FESTIVE20</strong>. Free delivery on orders of ₹499 or more.</p>
+        <div id="countdown" class="countdown" role="timer" aria-label="Time left in the sale"></div>
+        <a class="btn btn-accent" href="#shop">Shop the sale</a>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section aria-labelledby="deals-h">
+        <h2 id="deals-h" data-i18n="heading.deals">Festive deals</h2>
+        <div id="deals" class="grid"></div>
+      </section>
+
+      <section aria-label="Categories">
+        <div id="tiles" class="tiles"></div>
+      </section>
+
+      <section id="shop" aria-labelledby="shop-h">
+        <h2 id="shop-h">All products</h2>
+        <div class="filters">
+          <label>Category
+            <select id="category"><option value="">All</option></select>
+          </label>
+          <label>Price
+            <select id="price">
+              <option value="">Any price</option>
+              <option value="500">Under ₹500</option>
+              <option value="1000">Under ₹1,000</option>
+              <option value="5000">Under ₹5,000</option>
+              <option value="25000">Under ₹25,000</option>
+            </select>
+          </label>
+          <label>Sort by
+            <select id="sort">
+              <option value="">Featured</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+              <option value="rating">Customer rating</option>
+              <option value="discount">Biggest discount</option>
+            </select>
+          </label>
+          <p id="result-count" class="muted" aria-live="polite"></p>
+        </div>
+        <div id="grid" class="grid"></div>
+        <div class="center"><button id="more" class="btn btn-outline" hidden>Load more</button></div>
+      </section>
+
+      <section aria-labelledby="top-h">
+        <h2 id="top-h" data-i18n="heading.topRated">Top rated</h2>
+        <div id="top-rated" class="grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

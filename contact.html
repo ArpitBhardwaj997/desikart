@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us | DesiKart</title>
+  <meta name="description" content="Contact us - DesiKart online store">
+  <meta name="theme-color" content="#27338a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="wrap prose">
+    <h1>Contact us</h1>
+    <p>Have a question about an order, a product or this project? Send us a message and we will reply within 2 working days.</p>
+    <div class="contact-grid">
+      <form id="contact-form" class="form" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" autocomplete="name">
+          <p class="error" id="name-error"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" autocomplete="email">
+          <p class="error" id="email-error"></p>
+        </div>
+        <div class="field">
+          <label for="mobile">Mobile number (optional)</label>
+          <div class="phone"><span>+91</span><input id="mobile" inputmode="numeric" maxlength="10" autocomplete="tel-national"></div>
+          <p class="error" id="mobile-error"></p>
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <select id="subject">
+            <option value="">Choose a subject</option>
+            <option>Order or delivery</option>
+            <option>Return or refund</option>
+            <option>Product question</option>
+            <option>Payment or coupon</option>
+            <option>Feedback</option>
+          </select>
+          <p class="error" id="subject-error"></p>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message"></textarea>
+          <p class="error" id="message-error"></p>
+        </div>
+        <p class="ok" id="form-status" role="status"></p>
+        <button class="btn btn-block">Send message</button>
+      </form>
+      <aside class="summary">
+        <h2>Customer care</h2>
+        <p><strong>Email</strong><br>support@desikart.in</p>
+        <p><strong>Hours</strong><br>Monday to Saturday, 9 am to 6 pm IST</p>
+        <p><strong>Address</strong><br>DesiKart Demo Office, 123 Demo Street, New Delhi 110001</p>
+        <p class="muted small">These are sample details for a student project.</p>
+      </aside>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/pages/contact.js"></script>
+</body>
+</html>

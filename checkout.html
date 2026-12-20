@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | DesiKart</title>
+  <meta name="description" content="Checkout - DesiKart online store">
+  <meta name="theme-color" content="#27338a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="wrap">
+    <h1>Checkout</h1>
+    <div id="checkout-root">
+      <ol class="steps" id="steps">
+        <li>Address</li><li>Payment</li><li>Review</li>
+      </ol>
+      <div class="checkout-layout">
+        <div>
+          <form id="address-form" class="form" novalidate></form>
+          <form id="payment-form" class="form" novalidate hidden></form>
+          <section id="review" class="form review" hidden>
+            <h2>Review your order</h2>
+            <div id="review-body"></div>
+            <div class="row">
+              <button type="button" class="btn btn-outline" data-back="2">Back</button>
+              <button type="button" class="btn" id="place">Place order</button>
+            </div>
+          </section>
+        </div>
+        <aside class="summary" id="summary" aria-label="Order summary"></aside>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/pages/checkout.js"></script>
+</body>
+</html>
